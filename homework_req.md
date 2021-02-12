@@ -33,7 +33,7 @@
 > - Power-Law Gray Level Transform
 > - Laplacian Operator (Positive/Negative)
 
-See [first section](#available-filters)
+See the filters section in the [table of contents](Home.md)
 
 > The program must handle 24bit BMP files, and they must be read as raw data off the disk
 
@@ -71,3 +71,15 @@ See the `objects.runnables` package. It implements a `Producer` and a `Consumer`
 
 The `Timer` singleton is implemented to actually keep track of execution times via 2 hash maps. All classes that extend `Generic Job` have the `duration` field and they all implement a method that uses the `Timer` singleton.  
 At the end of the program, a summary is shown, highlighting the execution time for each component;
+
+## What I Learned
+
+1. How to implement the Producer-Consumer design pattern
+2. Some basic digital image processing algorithms
+3. How to write a custom parser for various file formats (24-bit BMP in this case)
+
+Overall, i found this project rather captivating, as I have never touched digital image processing before. While I know these are trivial algorithms, I enjoyed implementing them and I am happy ith the result.
+
+Writing my own parser for the 24-bit BMP file format was... interesting, and a bit more challenging than I expected it to be.
+
+I have never attempted to implement the `Producer-Consumer` design pattern before, so implementing it now was prime learning material. Ideally, I would have implemented my own custom `BlockingQueue`, but I ran out of time and energy.
