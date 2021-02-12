@@ -18,7 +18,7 @@ Each of those section is parsed into the appropriately named method: `readBmpHea
 We won't go into too much detail, as these methods are basically a switch statement on the current byte index, in order to make out what attribute it represents.
 
 What is of importance in this thread, are the three methods `FSM_State1()`, `FSM_State2()` and  `FSM_State3()`. What they do is that each of them parses an 8bit section of the 24bits that represent a pixel inside the Raw Pixel Data section. Inside this section, the color intensity for each channel of the pixel is represented on 8 bits, in reverse order (blue-green-red instead of red-green-blue).  
-The `FSM_State1()` method creates a new [`Pixel`](../image/pixel.md) object and sets the blue channel intensity on all 3 channels, the red and green one being overwritten in the next states.  
+The `FSM_State1()` method creates a new [`Pixel`](https://github.com/mikeanth-dev/Simp/wiki/Pixel) object and sets the blue channel intensity on all 3 channels, the red and green one being overwritten in the next states.  
 The `FSM_State2()` method overwrites the green channel intensity for the pixel created previously.  
 The `FSM_State3()` method overwrites the red channel intensity for the pixel created in `FSM_State1()`.  
 At this point, a complete pixel has been read from disk, and we can move on to the next one.  

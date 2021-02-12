@@ -9,7 +9,7 @@ The actual method by which the `duration` gets calculated is further implemented
 
 ## Classes that extend `GenericJob`
 
-- [`GenericFilter`](filters/generic_filter.md)
-- [`ArgParser`](singletons/arg_parser.md)
-- [`BmpIO`](singletons/bmp_io.md)
-- [`FilterBuilder`](singletons/filter_builder.md)
+- [`GenericFilter`](https://github.com/mikeanth-dev/Simp/wiki/GenericFilter)
+- [`ArgParser`](https://github.com/mikeanth-dev/Simp/wiki/ArgParser)
+- [`BmpIO`](https://github.com/mikeanth-dev/Simp/wiki/BmpIO)
+- [`FilterBuilder`](https://github.com/mikeanth-dev/Simp/wiki/FilterBuilder)

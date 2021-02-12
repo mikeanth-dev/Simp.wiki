@@ -22,7 +22,7 @@ Both `setters` for the `inputFile` and the `outputFile` take in as arguments a `
 Next, there is the actual parsing method, `parse(String[] args)`, which takes the `args` argument from the `main(final String[] args)` function.  
 > Note that this function is `private` as well, and thus inaccessible from outside of the class.
 
-The final method, which implements the actual functionality of the app is `parseArguments(final String[] args)`. What this method does is that it runs the `parse(final String[] args)` method and keeps track of execution time via the [`Timer`](timer.md) singleton.  
+The final method, which implements the actual functionality of the app is `parseArguments(final String[] args)`. What this method does is that it runs the `parse(final String[] args)` method and keeps track of execution time via the [`Timer`](https://github.com/mikeanth-dev/Simp/wiki/Timer) singleton.  
 > Keep in mind that this class extends `GenericJob`, so it has a field that stored the `duration`.
 
 Finally, the `toString()` method is overridden to return basically a short description of this class: "Argument parser".

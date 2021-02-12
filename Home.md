@@ -4,26 +4,26 @@ In this wiki you will find a small documentation for (almost) each class impleme
 
 ## Table of Contents
 
-1. [App Architecture](architecture/arch.md)
+1. [App Architecture](https://github.com/mikeanth-dev/Simp/wikiArchitecture)
 2. Classes documentation
 
-   - ['App'](classes/app.md)
+   - ['App'](https://github.com/mikeanth-dev/Simp/wiki/App)
    - Objects
-     - ['GenericJob'](classes/objects/generic_job.md)
+     - ['GenericJob'](https://github.com/mikeanth-dev/Simp/wiki/GenericJob)
      - Filters
-       - ['GenericFilter`](classes/filters/generic_filter.md)
+       - ['GenericFilter`](https://github.com/mikeanth-dev/Simp/wiki/GenericFilter)
      - Image
-       - ['BitmapImage'](classes/objects/image/bitmap_image.md)
-       - ['Image'](classes/objects/image/image.md)
-       - ['Pixel'](classes/image/../objects/image/pixel.md)
+       - ['BitmapImage'](https://github.com/mikeanth-dev/Simp/wiki/BitmapImage)
+       - ['Image'](https://github.com/mikeanth-dev/Simp/wiki/Image)
+       - ['Pixel'](https://github.com/mikeanth-dev/Simp/wiki/Pixel)
      - Runnables
-       - ['Producer'](classes/objects/runnables/producer.md)
-       - ['Consumer'](classes/objects/runnables/consumer.md)
+       - ['Producer'](https://github.com/mikeanth-dev/Simp/wiki/Producer)
+       - ['Consumer'](https://github.com/mikeanth-dev/Simp/wiki/Consumer)
      - Singletons
-       - ['ArgParser'](classes/objects/singletons/arg_parser.md)
-       - ['BmpIO'](classes/objects/singletons/bmp_io.md)
-       - ['FilterBuilder'](classes/objects/singletons/filter_builder.md)
-       - ['Prompter'](classes/objects/singletons/prompter.md)
-       - ['Timer'](classes/objects/singletons/timer.md)
+       - ['ArgParser'](https://github.com/mikeanth-dev/Simp/wiki/ArgParser)
+       - ['BmpIO'](https://github.com/mikeanth-dev/Simp/wiki/BmpIO)
+       - ['FilterBuilder'](https://github.com/mikeanth-dev/Simp/wiki/FilterBuilder)
+       - ['Prompter'](https://github.com/mikeanth-dev/Simp/wiki/Prompter)
+       - ['Timer'](https://github.com/mikeanth-dev/Simp/wiki/Timer)
 
-3. Overview of the [homework requirements](homework_req.md)
+3. Overview of the [homework requirements](https://github.com/mikeanth-dev/Simp/wiki/HomeworkRequirements)

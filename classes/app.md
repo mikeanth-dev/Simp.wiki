@@ -7,7 +7,7 @@ When the `jar` file is called, what happens is that the `main` method from this 
 
 By inspecting this method a bit closely, we get a better understanding of what actually happens under the hood.
 
-Initially, we can observe that some singletons are implemented, specfically [`ArgParser`](objects/singletons/arg_parser.md) and [`FilterBuilder`](objects/singletons/filter_builder.md). You can see a more detailed explanation of what each of them do in their respective wiki pages, but as a general idea, `ArgParser` parses the input arguments provided via the command line, and `FilterBuilder` runs an interactive shell session that guides you in selecting which filters you wish to apply to the image and the order.
+Initially, we can observe that some singletons are implemented, specfically [`ArgParser`](https://github.com/mikeanth-dev/Simp/wiki/ArgParser) and [`FilterBuilder`](https://github.com/mikeanth-dev/Simp/wiki/FilterBuilder). You can see a more detailed explanation of what each of them do in their respective wiki pages, but as a general idea, `ArgParser` parses the input arguments provided via the command line, and `FilterBuilder` runs an interactive shell session that guides you in selecting which filters you wish to apply to the image and the order.
 
 ``` java
 ...
@@ -22,7 +22,7 @@ final File output = argParser.getOutputFile();
 ...
 ```
 
-Next, if the `input` and `output` files are valid, the [`BmpIO`](objects/singletons/bmp_io.md) singleton jumps in and parses the input image, and stores it into an [`Image`](objects/image/image.md) object.
+Next, if the `input` and `output` files are valid, the [`BmpIO`](https://github.com/mikeanth-dev/Simp/wiki/BmpIO) singleton jumps in and parses the input image, and stores it into an [`Image`](https://github.com/mikeanth-dev/Simp/wiki/Image) object.
 
 ``` java
 ...
@@ -54,7 +54,7 @@ bmpIO.write(temp, output.getAbsolutePath());
 ...
 ```
 
-In order to analyze and inspect the performance of our app, all of these classes mentioned above have their execution time tracked (see the [`GenericJob`](objects/generic_job.md) class), and displayed at the end.
+In order to analyze and inspect the performance of our app, all of these classes mentioned above have their execution time tracked (see the [`GenericJob`](https://github.com/mikeanth-dev/Simp/wiki/GenericJob) class), and displayed at the end.
 
 ``` java
 ...

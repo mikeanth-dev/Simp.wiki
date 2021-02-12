@@ -33,7 +33,7 @@
 > - Power-Law Gray Level Transform
 > - Laplacian Operator (Positive/Negative)
 
-See the filters section in the [table of contents](Home.md)
+See the filters section in the [table of contents](https://github.com/mikeanth-dev/Simp/wiki/Home)
 
 > The program must handle 24bit BMP files, and they must be read as raw data off the disk
 
