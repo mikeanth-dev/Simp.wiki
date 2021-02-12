@@ -1,6 +1,6 @@
 # Table of Contents
 
-1. [App Architecture](https://github.com/mikeanth-dev/Simp/wikiArchitecture)
+1. [App Architecture](https://github.com/mikeanth-dev/Simp/wiki/Architecture)
 2. Classes documentation
 
    - ['App'](https://github.com/mikeanth-dev/Simp/wiki/App)
