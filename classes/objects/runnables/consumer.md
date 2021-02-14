@@ -4,7 +4,7 @@ This thread is implemented in order to consume a given bitmap image with the `Pr
 
 ## Description
 
-> IMPORTANT NOTE: The referenced material for the bitmap file structure is found [here](medium.com/sysf/bits-to-bitmaps-a-simple-walkthrough-of-bmp-image-format-765dc6857393)
+> IMPORTANT NOTE: The referenced material for the bitmap file structure is found [here](http://www.medium.com/sysf/bits-to-bitmaps-a-simple-walkthrough-of-bmp-image-format-765dc6857393)
 
 What the consumer thread does is that it reads what the producer thread puts into the `BlockingQueue` as long as it is not empty, and then parses the given bits in order to build a bitmap image.
 
